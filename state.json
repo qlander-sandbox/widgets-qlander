@@ -1,6 +1,15 @@
 {
  "v": 5,
- "lease": null,
+ "lease": {
+  "owner": "50700277836.1.7029dfce",
+  "until": "2026-12-21T00:29:29.000Z",
+  "acquiredAt": "2026-12-21T00:21:29.000Z",
+  "executor": {
+   "runId": 50700277836,
+   "attempt": 1,
+   "job": "Queue tick"
+  }
+ },
  "seq": 406,
  "nextLineage": 68,
  "journal": null,
